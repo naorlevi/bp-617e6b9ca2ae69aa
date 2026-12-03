@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+<title>פודקאסט ספרים</title>
+<link>https://naorlevi.github.io/bp-617e6b9ca2ae69aa/</link>
+<atom:link href="https://naorlevi.github.io/bp-617e6b9ca2ae69aa/show.rss" rel="self" type="application/rss+xml"/>
+<language>he</language>
+<description>סיכומי ספרים בעברית, עם כל העלילה, הדמויות והרעיונות המרכזיים.</description>
+<itunes:author>פודקאסט ספרים</itunes:author>
+<itunes:summary>סיכומי ספרים בעברית, עם כל העלילה, הדמויות והרעיונות המרכזיים.</itunes:summary>
+<itunes:explicit>false</itunes:explicit>
+<itunes:owner><itunes:name>פודקאסט ספרים</itunes:name><itunes:email>podcast@example.com</itunes:email></itunes:owner>
+<itunes:type>episodic</itunes:type>
+<itunes:image href="https://naorlevi.github.io/bp-617e6b9ca2ae69aa/cover.jpg"/>
+<itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
+<image><url>https://naorlevi.github.io/bp-617e6b9ca2ae69aa/cover.jpg</url><title>פודקאסט ספרים</title><link>https://naorlevi.github.io/bp-617e6b9ca2ae69aa/</link></image>
+<item>
+<title>קיצור תולדות האנושות</title>
+<link>https://naorlevi.github.io/bp-617e6b9ca2ae69aa/episodes/sapiens.html</link>
+<description><![CDATA[פרק מספר 2: קיצור תולדות האנושות. סיכום מלא של הספר בעברית, כולל העלילה, הדמויות והרעיונות המרכזיים. התמליל המלא זמין בקישור.]]></description>
+<itunes:summary>פרק מספר 2: קיצור תולדות האנושות. סיכום מלא של הספר בעברית, כולל העלילה, הדמויות והרעיונות המרכזיים. התמליל המלא זמין בקישור.</itunes:summary>
+<enclosure url="https://naorlevi.github.io/bp-617e6b9ca2ae69aa/episodes/sapiens.mp3" length="7128908" type="audio/mpeg"/>
+<guid isPermaLink="false">bp-sapiens</guid>
+<pubDate>Thu, 03 Dec 2026 17:36:31 +0000</pubDate>
+<itunes:duration>00:09:54</itunes:duration>
+<itunes:author>פודקאסט ספרים</itunes:author>
+<itunes:episode>2</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<podcast:transcript url="https://naorlevi.github.io/bp-617e6b9ca2ae69aa/episodes/sapiens.html" type="text/html" language="he"/>
+</item>
+<item>
+<title>הזקן והים</title>
+<link>https://naorlevi.github.io/bp-617e6b9ca2ae69aa/episodes/old-man-and-the-sea.html</link>
+<description><![CDATA[פרק מספר 1: הזקן והים. סיכום מלא של הספר בעברית, כולל העלילה, הדמויות והרעיונות המרכזיים. התמליל המלא זמין בקישור.]]></description>
+<itunes:summary>פרק מספר 1: הזקן והים. סיכום מלא של הספר בעברית, כולל העלילה, הדמויות והרעיונות המרכזיים. התמליל המלא זמין בקישור.</itunes:summary>
+<enclosure url="https://naorlevi.github.io/bp-617e6b9ca2ae69aa/episodes/old-man-and-the-sea.mp3" length="6458444" type="audio/mpeg"/>
+<guid isPermaLink="false">bp-old-man-and-the-sea</guid>
+<pubDate>Wed, 02 Dec 2026 18:25:40 +0000</pubDate>
+<itunes:duration>00:08:58</itunes:duration>
+<itunes:author>פודקאסט ספרים</itunes:author>
+<itunes:episode>1</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<podcast:transcript url="https://naorlevi.github.io/bp-617e6b9ca2ae69aa/episodes/old-man-and-the-sea.html" type="text/html" language="he"/>
+</item>
+</channel>
+</rss>
