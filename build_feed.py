@@ -19,7 +19,6 @@ f'<atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>',
 '<itunes:summary>סיכומי ספרים בעברית, עם כל העלילה, הדמויות והרעיונות המרכזיים.</itunes:summary>',
 '<itunes:explicit>false</itunes:explicit>',
 '<itunes:type>episodic</itunes:type>',
-'<itunes:block>yes</itunes:block>',
 f'<itunes:image href="{base}/cover.jpg"/>',
 '<itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>',
 '<image><url>%s/cover.jpg</url><title>פודקאסט ספרים</title><link>%s/</link></image>' % (base, base)]
