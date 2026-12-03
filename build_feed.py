@@ -53,4 +53,18 @@ out += ['</channel>', '</rss>']
 data = '\n'.join(out) + '\n'
 for fn in ('show.rss', 'feed.xml'):
     open(os.path.join(here, fn), 'w', encoding='utf-8').write(data)
+# jsDelivr variant: media + cover + feed self-link on jsDelivr (correct MIME types); transcript pages stay on github.io
+repo = base.rstrip('/').split('/')[-1]; user = base.split('//')[1].split('.')[0]
+jsd = f'https://cdn.jsdelivr.net/gh/{user}/{repo}'
+j = data.replace(f'{base}/show.rss', f'{jsd}/jsd.rss').replace(f'{base}/cover.jpg', f'{jsd}/cover.jpg')
+j = j.replace(f'enclosure url="{base}/episodes/', f'enclosure url="{jsd}/episodes/')
+open(os.path.join(here, 'jsd.rss'), 'w', encoding='utf-8').write(j)
+# lite variant (github.io): minimal tag set, to separate "parser dislikes something" from "domain problem"
+import re as _re
+l = data
+for pat in (r'<atom:link[^>]*/>\n', r'<image>.*?</image>\n', r'<link>[^<]*</link>\n', r'<podcast:transcript[^>]*/>\n',
+            r'<itunes:episodeType>[^<]*</itunes:episodeType>\n', r'<itunes:type>[^<]*</itunes:type>\n', r'<itunes:owner>.*?</itunes:owner>\n'):
+    l = _re.sub(pat, '', l, flags=_re.S)
+l = l.replace(' xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0"', '')
+open(os.path.join(here, 'lite.rss'), 'w', encoding='utf-8').write(l)
 print('feed.xml written,', len(eps), 'episodes')
