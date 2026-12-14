@@ -76,6 +76,8 @@ for e in eps:
         f"<itunes:episode>{e['num']}</itunes:episode>",
         '<itunes:episodeType>full</itunes:episodeType>',
         '<itunes:explicit>false</itunes:explicit>',
+        *([f'<itunes:image href="{base}/covers/{e["slug"]}.jpg"/>'] if e.get('cover') else []),
+        *([f'<podcast:chapters url="{base}/episodes/{e["slug"]}.chapters.json" type="application/json+chapters"/>'] if e.get('chapters') else []),
         f'<podcast:transcript url="{page}" type="text/html" language="he"/>',
         f'<podcast:transcript url="{txt_url}" type="text/plain" language="he"/>',
         '</item>',
